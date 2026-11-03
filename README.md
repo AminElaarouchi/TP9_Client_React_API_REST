@@ -19,3 +19,17 @@ Le client utilise `/banque/comptes`, l'endpoint réel du TP8. Le proxy Vite tran
 - `src/App.jsx` : assemblage, rafraîchissement et gestion des erreurs.
 
 Le TP utilise Vite pour le serveur React, avec les mêmes commandes `npm start` et port `3000` que dans l'énoncé. Vérification : `npm run build`.
+
+## Résultat vérifié
+
+Commande exécutée le 3 novembre 2026 :
+
+```powershell
+npm run build
+```
+
+Build Vite réussi : 82 modules transformés. Le client n’a pas été testé dans un navigateur avec le serveur TP8.
+
+![Résultat de la vérification dans le terminal](docs/verification-terminal.png)
+
+L’image est une transcription visuelle de la sortie réelle de vérification ; la capture native de la fenêtre du terminal n’était pas disponible dans cet environnement.
